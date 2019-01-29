@@ -1,23 +1,44 @@
 Welcome to the Problem-Statements wiki!
 
-### Data Cleaning
-[[Birth and Death records - data cleaning ]]
+## Nature of tasks:
+- Mapping on OpenStreetMap
+- Data Cleaning
+- - Clean CSV preparation: [see guide]
 
-### Data Analysis, Visualisation
-[[Birth and Death records - data analysis ]]  
+- Data Analysis and Visualization
+- - Time based
+- - Location/GIS based
+- - Linguistic
 
-#### Video data Analysis
-[[Count vehicles passing on road]]
-[[Count persons passing in CCTV footage]]
+- Data processing (creating other forms of data from existing)
 
-### Programming
+- Video Data Analysis
+- - Counting people
+- - Counting vehicles
+
+- Programming: Scraping data
+- Programming: Fixing or transforming data
+
+
+## Themes
+
+### Transport
+- [[PMPML GPS Logs of 8 days]]  
+- [[Mapping Rural Roads of Maharashtra on OpenStreetMap]]
+- [[Count vehicles passing on road]]
+- [[Make road routes from stop locations]]
+
+### Population
+- [[Birth and Death records]]
+- [[Count persons passing in CCTV footage]]
+
+### Environment
+- [[Pune Tree Census Draft data]] 
+
+### Sewage Treatment in Pune
 [[Scrape data from STP app]]
-[[Fix misinterpreted dates in datasets on Pune Open Data Portal]]
 
-### Mapping
-[[MH Rural Roads mapping in OpenStreetMap]]
+## Tasks that apply across themes
+- [[Fix misinterpreted dates in excel file]]
 
-### GIS Related
-[[Pune Tree Census Draft data]]  
-[[PMPML GPS Logs of 8 days]]  
-[[Make road routes from stop locations]]
+
