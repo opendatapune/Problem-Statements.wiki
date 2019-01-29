@@ -1,5 +1,5 @@
-### GIS : Make road routes from stop locations
-We have Pune's bus routes data is in the form of sequence of stops, which translates to a series of lat-long points like in the screenshot below. 
+We have Pune's bus routes data is in the form of sequence of stops, which translates to a series of lat-long points like in the screenshot below.  
+
 ![bus-route-lines](https://i.imgur.com/MtsaFEo.png)
 
 1. Make a program that takes in this array of lat-long points, and generates an on-road route, with the sequence properly maintained. 
