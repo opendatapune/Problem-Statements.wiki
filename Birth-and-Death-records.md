@@ -5,7 +5,10 @@ There are excels from various years having date-wise birth and death records (an
 There can be some great trend analysis and time-based visualizations on this, but some data cleaning will be needed first:
 
 #### Dates misinterpreted
-- Fix dates problem : Excel has interpreted dd/mm/yyyy dates as mm/dd/yyyy dates at many places. 
+![bad1](https://i.imgur.com/i6EpLVM.jpg)  
+![bad2](https://i.imgur.com/cx1RG0X.jpg)  
+
+- Excel has interpreted dd/mm/yyyy dates as mm/dd/yyyy dates at many places.
 - Example : what was supposed to be 2nd jan, 3rd jan, 4th jan is being interpreted and stored in the excel file as 1st feb, 1st mach, 1st april.
 - This issue is being seen wherever the first number is less than 12, so is repeated at many places.
 - This could to be resolved, and correct date applied, through a program or spreadsheet formula or other means. So, participants are invited to figure this out and fix the data.
