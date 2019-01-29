@@ -15,9 +15,6 @@ Welcome to the Problem-Statements wiki!
 - Data processing (creating other forms of data from existing)
 
 - Video Data Analysis
-- - Counting people
-- - Counting vehicles
-
 - Programming: Scraping data
 - Programming: Fixing or transforming data
 
