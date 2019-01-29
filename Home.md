@@ -38,10 +38,12 @@ Welcome to the Problem-Statements wiki!
 - [[Pune Tree Census Draft data]] 
 
 ### Sewage Treatment in Pune
-[[Scrape data from STP app]]
+- [[Scrape data from STP app]]
 
 ### Finance
-[[PMJDY banks data analysis]]
+- [[Property Tax data on PODP]]
+- [[PMJDY banks data analysis]]
+
 
 ## Tasks that apply across themes
 - [[Fix misinterpreted dates in excel file]]
