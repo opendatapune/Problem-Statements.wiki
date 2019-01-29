@@ -40,6 +40,9 @@ Welcome to the Problem-Statements wiki!
 ### Sewage Treatment in Pune
 [[Scrape data from STP app]]
 
+### Finance
+[[PMJDY banks data analysis]]
+
 ## Tasks that apply across themes
 - [[Fix misinterpreted dates in excel file]]
 
