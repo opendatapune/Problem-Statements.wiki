@@ -4,6 +4,8 @@ Welcome to the Problem-Statements wiki!
 - Mapping on OpenStreetMap
 - Data Cleaning
 - - Clean CSV preparation: [see guide]
+- - Unpivoting or making wide to narrow
+- - Compiling multiple sheets together
 
 - Data Analysis and Visualization
 - - Time based
