@@ -25,5 +25,6 @@ After data cleaning and compiling is done, then analysis is possible.
 - - eg: some month having too low numbers indicating data wasn't collected for those dates properly.
 - Compare with historical events, passing of laws like legislation on early sex determination, weather events
 - Compare between the genders
+
 ### Participate
-https://github.com/opendatapune/Problem-Statements/wiki/Birth-and-Death-records
+https://github.com/opendatapune/Problem-Statements/issues/5
