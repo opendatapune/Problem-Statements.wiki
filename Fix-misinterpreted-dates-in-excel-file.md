@@ -13,4 +13,4 @@ There are cases on Pune Open Data Portal where the excel file as submitted by co
  on PODP. For details with screenshots see [[Birth-and-Death-records]]
 
 ### Participate
-https://github.com/opendatapune/Problem-Statements/wiki/Fix-misinterpreted-dates-in-excel-file
+https://github.com/opendatapune/Problem-Statements/issues/13
