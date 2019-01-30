@@ -6,3 +6,6 @@ The rows can be at one second or more seconds interval.
 
 ### Advancements if possible
 - For same video footage, produce different quality levels (bitrate, resolution) and find out threshold below which program can no longer count accurately.
+
+### Participate
+https://github.com/opendatapune/Problem-Statements/wiki/Count-persons-passing-in-CCTV-footage
