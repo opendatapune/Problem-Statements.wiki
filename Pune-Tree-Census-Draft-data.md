@@ -19,4 +19,4 @@ This is draft data from them, they have requested for feedback on it. So this da
 2. How does canopy, height, girth, species stats vary across the city and between wards?
 
 ### Participate
-https://github.com/opendatapune/Problem-Statements/wiki/Pune-Tree-Census-Draft-data
+https://github.com/opendatapune/Problem-Statements/issues/7
