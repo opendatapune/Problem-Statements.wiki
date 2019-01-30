@@ -4,7 +4,7 @@ Output should be in the form of a CSV file, with columns: time in seconds, accum
 
 The rows can be at one second or more seconds interval.
 
-### Advancements is possible
+### Advancements if possible
 - Night time footage counting
 - Vehicle types recognition
 - For same video footage, produce different quality levels (bitrate, resolution) and find out threshold below which program can no longer count accurately.
