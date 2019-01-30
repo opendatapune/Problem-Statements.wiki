@@ -27,4 +27,4 @@ This task is a catch-all : Does not require any prior skills other than point-an
 - The taluka shapefiles were obtained through processing MH Villages shapefile in QGIS. The shapefile is available from the data repo. Filter down to the taluka, then dissolve. In Achalpur's case, a .5km buffer was first created to catch the disjointed areas in one polygon.
 
 ### Participate
-https://github.com/opendatapune/Problem-Statements/issues/1
+https://github.com/opendatapune/Problem-Statements/issues/15
