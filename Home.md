@@ -46,5 +46,5 @@ Welcome to the Problem-Statements wiki!
 
 ## Tasks that apply across themes
 - [[Fix misinterpreted dates in excel file]]
-- [[GUI tool to unpivot / make narrow pivoted data]]
+- [[GUI tool to unpivot, make narrow pivoted data]]
 
