@@ -12,4 +12,4 @@
 - If area information is available, can use geocoding to estimate lat-longs or wards
 - Identify differences in the data, like which areas yield lower property taxes, which yield higher.
 ### Participate
-https://github.com/opendatapune/Problem-Statements/wiki/Property-Tax-data-on-PODP
+https://github.com/opendatapune/Problem-Statements/issues/11
