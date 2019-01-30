@@ -11,4 +11,4 @@
 - Find co-relation between the parameters
 
 ### Participate
-https://github.com/opendatapune/Problem-Statements/wiki/Air-pollution-data-on-PODP
+https://github.com/opendatapune/Problem-Statements/issues/8
