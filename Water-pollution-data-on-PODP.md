@@ -8,3 +8,6 @@
 ## Data Analysis
 - Find out which places are experiencing more pollution than others
 - Find co-relation between the parameters
+
+### Participate
+https://github.com/opendatapune/Problem-Statements/wiki/Water-pollution-data-on-PODP
