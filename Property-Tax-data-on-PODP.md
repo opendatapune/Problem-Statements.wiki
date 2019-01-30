@@ -11,3 +11,5 @@
 - If ward information is available, can use ward shapefiles from [data repo](https://github.com/opendatapune/data) to visualize
 - If area information is available, can use geocoding to estimate lat-longs or wards
 - Identify differences in the data, like which areas yield lower property taxes, which yield higher.
+### Participate
+https://github.com/opendatapune/Problem-Statements/wiki/Property-Tax-data-on-PODP
