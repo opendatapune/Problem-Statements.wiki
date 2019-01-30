@@ -14,6 +14,7 @@ Following can be considered as "gold standard" of clean data:
 - extra columns added to indicate which sheet it was if multiple sheets combined
 - one serial number column for whole dataset so there's a primary key
 - If the original excel had multiple sheets and they are different kinds of data that cannot be combined, then create a separate csv for each sheet and name appropriately (worksheet name, and if order is important then a number too)
+- If there are different types of rows that should not be mixed in calculations, then add a column and populate it to disambiguate. eg: In the screenshot, rows for circle and zone are marked by a "circle_zone" column.
 
 The cleaned csv is then readable by your standard python program, data-viz tool, etc. So this is one major initial task in all data science, and something that needs to be done with nearly all the datasets on Pune Open Data Portal. These will be the micro-tasks of the hackathon that anyone can pick, do and get a proper output ready in a short time (and get credit for it!)
 
