@@ -10,6 +10,7 @@ Following can be considered as "gold standard" of clean data:
 - in headers, as far as possible avoid spaces and special chars (can use `_` or `-` to join words).
 - no merged cells (repeat values across a range instead)
 - no blank rows till the data is over
+- remove unnecessary subtotalling, totalling rows that would be necessary in print form for human readers but can lead to accidental miscalculations when a program reads the column and does arithmetic operations.
 - extra columns added to indicate which sheet it was if multiple sheets combined
 - one serial number column for whole dataset so there's a primary key
 - If the original excel had multiple sheets and they are different kinds of data that cannot be combined, then create a separate csv for each sheet and name appropriately (worksheet name, and if order is important then a number too)
