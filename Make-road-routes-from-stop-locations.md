@@ -9,5 +9,5 @@ We have Pune's bus routes data is in the form of sequence of stops, which transl
 2. Run this program on Pune's static-gtfs bus routes data. (available in data repo)
 - Will need to process the existing dataset to get the desired input of lat-long points.
 
-###participate
-https://github.com/opendatapune/Problem-Statements/wiki/Make-road-routes-from-stop-locations
+### Participate
+-https://github.com/opendatapune/Problem-Statements/wiki/Make-road-routes-from-stop-locations
