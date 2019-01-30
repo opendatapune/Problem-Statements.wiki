@@ -25,3 +25,6 @@ This task is to take these already existing standard functions to a larger non-c
 
 ## References
 - https://github.com/datameet-pune/datameet-pune.github.io/issues/13 : R program to unpivot created by an SICSR student after datameet session.
+
+## Participate
+-https://github.com/opendatapune/Problem-Statements/wiki/GUI-tool-to-unpivot%2C-make-narrow-pivoted-data
