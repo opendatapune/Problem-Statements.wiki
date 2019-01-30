@@ -8,4 +8,4 @@ Here's an example of some data analysis done on it 2 yrs ago, we can take it fur
 
 ### Participate
 
-https://github.com/opendatapune/Problem-Statements/wiki/PMJDY-banks-data-analysis
+https://github.com/opendatapune/Problem-Statements/issues/12
