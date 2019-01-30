@@ -43,6 +43,8 @@ Welcome to the Problem-Statements wiki!
 - [[Property Tax data on PODP]]
 - [[PMJDY banks data analysis]]
 
+### Geography
+- [[Maharashtra Village Boundaries]]
 
 ## Tasks that apply across themes
 - [[Fix misinterpreted dates in excel file]]
