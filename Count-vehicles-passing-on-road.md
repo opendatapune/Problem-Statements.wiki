@@ -3,3 +3,8 @@ Write a program that scans a video file containing footage of a road (to be arra
 Output should be in the form of a CSV file, with columns: time in seconds, accumulative count.
 
 The rows can be at one second or more seconds interval.
+
+### Advancements is possible
+- Night time footage counting
+- Vehicle types recognition
+- For same video footage, produce different quality levels (bitrate, resolution) and find out threshold below which program can no longer count accurately.
