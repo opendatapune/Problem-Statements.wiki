@@ -7,9 +7,16 @@ Following can be considered as "gold standard" of clean data:
 - no formatting
 - no line-breaks inside any cells or leading/trailing spaces
 - header only in top row
+- in headers, as far as possible avoid spaces and special chars (can use `_` or `-` to join words).
 - no merged cells (repeat values across a range instead)
 - no blank rows till the data is over
 - extra columns added to indicate which sheet it was if multiple sheets combined
 - one serial number column for whole dataset so there's a primary key
+- If the original excel had multiple sheets and they are different kinds of data that cannot be combined, then create a separate csv for each sheet and name appropriately (worksheet name, and if order is important then a number too)
 
 The cleaned csv is then readable by your standard python program, data-viz tool, etc. So this is one major initial task in all data science, and something that needs to be done with nearly all the datasets on Pune Open Data Portal. These will be the micro-tasks of the hackathon that anyone can pick, do and get a proper output ready in a short time (and get credit for it!)
+
+### Readme doc
+- Create a readme doc to accompany the CSV
+- List the columns and in case the name isn't clear, define them.
+- In case there was extra information about the data in the original file(s) that is feared to be lost in the cleaned CSV, then write it in the readme.
