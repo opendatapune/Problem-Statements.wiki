@@ -22,3 +22,8 @@ The cleaned csv is then readable by your standard python program, data-viz tool,
 - Create a readme doc to accompany the CSV
 - List the columns and in case the name isn't clear, define them.
 - In case there was extra information about the data in the original file(s) that is feared to be lost in the cleaned CSV, then write it in the readme.
+
+### Tools we can use
+- [OpenRefine](http://openrefine.org/) - A swiss army knife for all things data. Great for doing bulk operations, resolving spelling differences, etc. Has infinite undo/redo like photoshop, tasks can be captured in script and repeated on other datasets. Look it up on youtube!
+- [LibreOffice Calc](https://www.libreoffice.org/discover/calc/) - Paste by Ctrl+Shift+V, paste as unformatted text and control how each column is interpreted, find+replace using regexp's, have complete control over all aspects of the data.
+- Advanced text editors - Geany, VSCode, Sumblime, Atom.. there's many, and all do a great job in helping us clean our data
