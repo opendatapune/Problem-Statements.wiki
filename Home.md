@@ -1,23 +1,4 @@
-Welcome to the Problem-Statements wiki!
-
-## Nature of tasks:
-- Mapping on OpenStreetMap
-- Data Cleaning
-- - [[Clean CSV preparation]] (click to see guide)
-- - Unpivoting or making wide to narrow
-- - Compiling multiple sheets together
-
-- Data Analysis and Visualization
-- - Time based
-- - Location/GIS based
-- - Linguistic
-
-- Data processing (creating other forms of data from existing)
-
-- Video Data Analysis
-- Programming: Scraping data
-- Programming: Fixing or transforming data
-
+Welcome to the Problem-Statements wiki for Open Data Hackathon!
 
 ## Themes
 
@@ -47,3 +28,22 @@ Welcome to the Problem-Statements wiki!
 - [[Fix misinterpreted dates in excel file]]
 - [[GUI tool to unpivot, make narrow pivoted data]]
 
+----
+
+## Nature of tasks:
+- Mapping on OpenStreetMap
+- Data Cleaning
+- - [[Clean CSV preparation]] (click to see guide)
+- - Unpivoting or making wide to narrow
+- - Compiling multiple sheets together
+
+- Data Analysis and Visualization
+- - Time based
+- - Location/GIS based
+- - Linguistic
+
+- Data processing (creating other forms of data from existing)
+
+- Video Data Analysis
+- Programming: Scraping data
+- Programming: Fixing or transforming data
