@@ -25,6 +25,7 @@ In a transport system like PMPML, there are stretches where multiple routes oper
 
 ## Tips
 - Study the [static GTFS specifications](https://developers.google.com/transit/). It is a global common standard for transport data. So what you learn and implement here, you can replicate for several other transport systems in the world.
+- Analogy : Think of stops as letters in an alphabet. Then routes are words. We have to find the words with common patters, eg: `betting, vetting, sorting` : common pattern is "ting". But just `betting, vetting` have "tting" as common pattern.
 
 ## Participate
 - https://github.com/opendatapune/Problem-Statements/issues/17
