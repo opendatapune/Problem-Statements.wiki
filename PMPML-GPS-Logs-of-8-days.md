@@ -14,6 +14,10 @@ Download it from our data repo: https://github.com/opendatapune/data
 - Compare against scheduled static-gtfs data (also available at tgithub repo)
 - Create vehicle-level or route-level performance analysis, like speed charts
 - Compare day-on-day movement of same route/trip
+- Can we create some visualization like this?
+https://dash-gallery.plotly.host/dash-uber-rides
+- What is the average speed of vehicles moving within 100 metres of PMC or Deccan or Aundh or Balewadi...
+- Time of day and Day of Week analysis.  
 
 ### Participate
 
