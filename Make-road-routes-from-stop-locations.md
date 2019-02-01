@@ -9,5 +9,7 @@ We have Pune's bus routes data is in the form of sequence of stops, which transl
 2. Run this program on Pune's static-gtfs bus routes data. (available in data repo)
 - Will need to process the existing dataset to get the desired input of lat-long points.
 
+3. Layover multiple routes over one another and see if they coincide. Identify stretches of roads where most vehicles pass on. Create visualizations based on this density metric.
+
 ### Participate
 -https://github.com/opendatapune/Problem-Statements/issues/3
