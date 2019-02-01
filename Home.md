@@ -30,9 +30,9 @@ Welcome to the Problem-Statements wiki for Open Data Hackathon!
 
 ----
 
-## Criteria for data work
+## Guidelines for data work
 - [[Clean CSV preparation]] (click to see guide)
-- [[Visualization]]
+- [[Visualization guidelines]]
 
 ## Nature of tasks:
 This section gives an overview of the different kinds _technical_ tasks involved.
