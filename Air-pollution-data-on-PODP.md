@@ -9,6 +9,7 @@
 ## Data Analysis
 - Find out which places are experiencing more pollution than others
 - Find co-relation between the parameters
+- Find out the Medical related data (Number of ENT doctors, their practo profiles and reviews count etc.) and see if there is any correlation.
 
 ### Participate
 https://github.com/opendatapune/Problem-Statements/issues/8
