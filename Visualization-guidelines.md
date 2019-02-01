@@ -14,5 +14,5 @@ Just some guidelines and pitfalls to watch out for.
 - Is it relevant to the larger social issue?
 
 ### Pro Tips
-- `mpld3` library in python combines the standard `matplotlib` viz's with d3.js and makes the viz _interactive_ . [Check them out](http://mpld3.github.io/)!
+- `mpld3` library in python combines the standard `matplotlib` viz's with d3.js and makes the viz _interactive_ . [Check it out](http://mpld3.github.io/).
 - `folium` package in python converts your data having lat-longs into interactive, zoomable maps using leaflet.js library. It takes care of a lot of the coding grunt work. [Check out their code examples](https://python-visualization.github.io/folium/quickstart.html). 
