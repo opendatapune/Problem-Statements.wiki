@@ -10,8 +10,18 @@ In a transport system like PMPML, there are stretches where multiple routes oper
 - We don't know from advance what the patterns are; these have to be determined programmatically.
 - This is a good application for Machine Learning.
 
-## Desired output
-- Table with columns: Pattern (array or list of stop_id's), route_id, start position, end position, direction_id
+## Possible output
+- JSON like: 
+```
+[
+{ "pattern" : [ .. stop_id's.. ],
+  "routes": [ { "route_id": ___ , "start_position": __ , "end_position": __ },
+              ... ]
+},
+...
+]
+```
+- Or table: `Pattern (array or list of stop_id's), route_id, start_position, end_position, direction_id`  (with one pattern repeating for multiple routes)
 
 ## Tips
 - Study the [static GTFS specifications](https://developers.google.com/transit/). It is a global common standard for transport data. So what you learn and implement here, you can replicate for several other transport systems in the world.
