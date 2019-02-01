@@ -7,7 +7,7 @@ In a transport system like PMPML, there are stretches where multiple routes oper
 - For the transport authority planners, if they make a change like discontinuing a stop or adding a new one, then editing a "pattern" will ripple the change out to all the routes that are involved, making it much easier than manually having to edit each route's data.
 
 ## Machine Learning
-- We don't know from advance what the patterns are; these have to be determined programmatically.
+- We don't know from advance what the patterns are; these have to be detected programmatically.
 - This is a good application for Machine Learning.
 
 ## Possible output
