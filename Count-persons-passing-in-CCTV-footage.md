@@ -6,6 +6,7 @@ The rows can be at one second or more seconds interval.
 
 ### Advancements if possible
 - For same video footage, produce different quality levels (bitrate, resolution) and find out threshold below which program can no longer count accurately.
+- Attempt to find out if equal number of people entered and left the venue in case all entry exit points are covered.
 
 ### Participate
 -https://github.com/opendatapune/Problem-Statements/issues/6
