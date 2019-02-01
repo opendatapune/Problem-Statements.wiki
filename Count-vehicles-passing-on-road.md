@@ -8,6 +8,7 @@ The rows can be at one second or more seconds interval.
 - Night time footage counting
 - Vehicle types recognition
 - For same video footage, produce different quality levels (bitrate, resolution) and find out threshold below which program can no longer count accurately.
+- Create indicator of flow e.g. how many of the vehicles turn right/left or continue straight.
 
 ### Participate
 -https://github.com/opendatapune/Problem-Statements/issues/4
