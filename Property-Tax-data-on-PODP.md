@@ -11,6 +11,7 @@
 ### Data Analysis
 - Use ward shapefiles from [data repo](https://github.com/opendatapune/data) to visualize the data geospatially.
 - Identify differences in the data, like which areas yield lower property taxes, which yield higher.
+- Visualization for multi-year data
 
 ### Participate
 https://github.com/opendatapune/Problem-Statements/issues/11
