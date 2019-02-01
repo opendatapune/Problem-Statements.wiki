@@ -17,8 +17,9 @@ Welcome to the Problem-Statements wiki for Open Data Hackathon!
 - [[Air pollution data on PODP]]
 - [[Water pollution data on PODP]]
 
-### Sewage Treatment in Pune
+### Sanitation, waste treatment
 - [[Scrape data from STP app]]
+- [[Sanitation data on PODP]]
 
 ### Finance
 - [[Property Tax data on PODP]]
