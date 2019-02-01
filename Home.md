@@ -7,6 +7,7 @@ Welcome to the Problem-Statements wiki for Open Data Hackathon!
 - [[Mapping Rural Roads of Maharashtra on OpenStreetMap]]
 - [[Count vehicles passing on road]]
 - [[Make road routes from stop locations]]
+- [[Find common stop patterns in bus routes data]]
 
 ### Population
 - [[Birth and Death records]]
