@@ -8,7 +8,7 @@
 - Create choropleth maps.
 
 ## Tips
-- This is a good dataset to use to learn `folium` in python. [See example].
+- This is a good dataset to use to learn `folium` in python. [See example](https://python-visualization.github.io/folium/quickstart.html#Choropleth-maps).
 
 ## Participate
 - https://github.com/opendatapune/Problem-Statements/issues/16
