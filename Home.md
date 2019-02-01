@@ -30,7 +30,13 @@ Welcome to the Problem-Statements wiki for Open Data Hackathon!
 
 ----
 
+## Criteria for data work
+- [[Clean CSV preparation]] (click to see guide)
+- [[Visualization]]
+
 ## Nature of tasks:
+This section gives an overview of the different kinds _technical_ tasks involved.
+
 - Mapping on OpenStreetMap
 - Data Cleaning
 - - [[Clean CSV preparation]] (click to see guide)
