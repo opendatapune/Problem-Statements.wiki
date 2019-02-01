@@ -6,7 +6,7 @@ Just some guidelines and pitfalls to watch out for.
 - If interactive, is it understandable?
 
 ### Documentation
-- Aim to create a `Readme.md` doc to accompany the visualization(s), which explains about them.
+- ~Aim to~ create a `Readme.md` doc to accompany the visualization(s), which explains about them.
 
 ### Meta level
 - Is it conveying an insight coming out of the data?
