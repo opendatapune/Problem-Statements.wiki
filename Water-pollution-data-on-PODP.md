@@ -7,6 +7,7 @@
 
 ## Data Analysis
 - Find out which places are experiencing more pollution than others
+- Find out government statistics about disease based deaths at various hospitals. Try and match the locations
 - Find co-relation between the parameters
 
 ### Participate
