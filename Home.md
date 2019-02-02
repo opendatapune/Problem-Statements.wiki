@@ -5,13 +5,11 @@ Welcome to the Problem-Statements wiki for Open Data Hackathon!
 ### Transport
 - [[PMPML GPS Logs of 8 days]]  
 - [[Mapping Rural Roads of Maharashtra on OpenStreetMap]]
-- [[Count vehicles passing on road]]
 - [[Make road routes from stop locations]]
 - [[Find common stop patterns in bus routes data]]
 
 ### Population
 - [[Birth and Death records]]
-- [[Count persons passing in CCTV footage]]
 
 ### Environment
 - [[Pune Tree Census Draft data]] 
