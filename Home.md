@@ -30,11 +30,13 @@ Welcome to the Problem-Statements wiki for Open Data Hackathon!
 - [[Fix misinterpreted dates in excel file]]
 - [[GUI tool to unpivot, make narrow pivoted data]]
 
-----
+<br><hr><br>
 
 ## Guidelines for data work
-- [[Clean CSV preparation]] (click to see guide)
+- [[Clean CSV preparation]]
 - [[Visualization guidelines]]
+
+<br><hr><br>
 
 ## Technical nature of tasks:
 This section gives an overview of the different _technical_ kinds of  tasks involved.
