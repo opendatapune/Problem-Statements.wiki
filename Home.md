@@ -36,13 +36,13 @@ Welcome to the Problem-Statements wiki for Open Data Hackathon!
 - [[Clean CSV preparation]] (click to see guide)
 - [[Visualization guidelines]]
 
-## Nature of tasks:
-This section gives an overview of the different kinds _technical_ tasks involved.
+## Technical nature of tasks:
+This section gives an overview of the different _technical_ kinds of  tasks involved.
 
 - Mapping on OpenStreetMap
 - Data Cleaning
-- - [[Clean CSV preparation]] (click to see guide)
-- - Unpivoting or making wide to narrow
+- - Clean CSV preparation (see guide above)
+- - Unpivoting or making a dataset from wide to narrow
 - - Compiling multiple sheets together
 
 - Data Analysis and Visualization
