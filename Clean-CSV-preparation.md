@@ -26,4 +26,4 @@ The cleaned csv is then readable by your standard python program, data-viz tool,
 ### Tools we can use
 - [OpenRefine](http://openrefine.org/) - A swiss army knife for all things data. Great for doing bulk operations, resolving spelling differences, etc. Has infinite undo/redo like photoshop, tasks can be captured in script and repeated on other datasets. Look it up on youtube!
 - [LibreOffice Calc](https://www.libreoffice.org/discover/calc/) - Paste by Ctrl+Shift+V, paste as unformatted text and control how each column is interpreted, find+replace using regexp's, have complete control over all aspects of the data.
-- Advanced text editors - Geany, VSCode, Sumblime, Atom.. there's many, and all do a great job in helping us clean our data
+- Advanced text editors - Notepad++, VSCode, Geany, SumblimeText, Atom.. there's many, and all do a great job in helping us clean our data
