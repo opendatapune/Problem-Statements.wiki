@@ -1,1 +1,16 @@
-qw
+## Data
+- [MH RTO New vehicle registrations 2000-2017.pdf](https://github.com/opendatapune/data/blob/master/MH%20RTO%20New%20vehicle%20registrations%202000-2017.pdf): New vehicles registered at all RTOs in Maharashtra, split by vehicle types, spanning 7 years (FY 2000-01 to 2016-17)
+- [MH RTO vehicle population 2000-2017.pdf](https://github.com/opendatapune/data/blob/master/MH%20RTO%20vehicle%20population%202000-2017.pdf): Cumulative number of vehicles in registries of all RTOs in Maharashtra, split by vehicle types, spanning 7 years (FY 2000-01 to 2016-17)
+
+## Data cleaning
+- Data is in PDFs. It can be extracted using [Tabula](https://tabula.technology/) tool.
+- Each year spans 4 pages, with index being same (vehicle types) but top header cycling through all RTOs in Maharashtra. So every set of 4 pages will have to be combined horizontally. 
+- After that, different years' data will have to be combined. (add extra column to show year)
+- Keep the new-vehicles and the population datasets separate, but check whether they have same vehicle-types and places.
+
+## Data analysis
+Some things we can do
+- Analyse year on year trends.
+- Compare between cities, regions.
+- Tie in with contemporary historical events like legislation, governance decisions.
+- Find relation between new registrations and population numbers. Do they add up? Would there be expiration numbers of any kind?
