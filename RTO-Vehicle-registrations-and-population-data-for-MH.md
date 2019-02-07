@@ -1,6 +1,6 @@
 ## Data
-- [MH RTO New vehicle registrations 2000-2017.pdf](https://github.com/opendatapune/data/blob/master/MH%20RTO%20New%20vehicle%20registrations%202000-2017.pdf): New vehicles registered at all RTOs in Maharashtra, split by vehicle types, spanning 7 years (FY 2000-01 to 2016-17)
-- [MH RTO vehicle population 2000-2017.pdf](https://github.com/opendatapune/data/blob/master/MH%20RTO%20vehicle%20population%202000-2017.pdf): Cumulative number of vehicles in registries of all RTOs in Maharashtra, split by vehicle types, spanning 7 years (FY 2000-01 to 2016-17)
+- [MH RTO New vehicle registrations 2000-2017.pdf](https://github.com/opendatapune/data/blob/master/MH%20RTO%20New%20vehicle%20registrations%202000-2017.pdf): New vehicles registered at all RTOs in Maharashtra, split by vehicle types, spanning 17 years (FY 2000-01 to 2016-17)
+- [MH RTO vehicle population 2000-2017.pdf](https://github.com/opendatapune/data/blob/master/MH%20RTO%20vehicle%20population%202000-2017.pdf): Cumulative number of vehicles in registries of all RTOs in Maharashtra, split by vehicle types, spanning 17 years (FY 2000-01 to 2016-17)
 
 ## Data cleaning
 - Data is in PDFs. It can be extracted using [Tabula](https://tabula.technology/) tool.
