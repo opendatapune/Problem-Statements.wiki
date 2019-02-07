@@ -4,8 +4,8 @@
 
 ## Data cleaning
 - Data is in PDFs. It can be extracted using [Tabula](https://tabula.technology/) tool.
-- Each year spans 4 pages, with index being same (vehicle types) but top header cycling through all RTOs in Maharashtra. So every set of 4 pages will have to be combined horizontally. 
-- After that, different years' data will have to be combined. (add extra column to show year)
+- Each year spans 4 pages, with index being same (vehicle types) but top header cycling through all RTOs in Maharashtra. So every set of 4 pages will have to be combined horizontally _after_ extraction with Tabula. 
+- After each year's data is converted to separate csv, all years' data to be combined. (add extra column to show year)
 - Keep the new-vehicles and the population datasets separate, but check whether they have same vehicle-types and places.
 
 ## Data analysis
