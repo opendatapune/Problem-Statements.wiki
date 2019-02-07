@@ -14,3 +14,5 @@ Some things we can do
 - Compare between cities, regions.
 - Tie in with contemporary historical events like legislation, governance decisions.
 - Find relation between new registrations and population numbers. Do they add up? Would there be expiration numbers of any kind?
+
+## Participate
