@@ -3,7 +3,7 @@ https://www.mahadiscom.in/reliability-indices/ : PDFs for each month spanning so
 
 ## Data Cleaning
 - There are monthwise PDFs for each Financial Year
-- 2017-18 data is already collated and cleaned and posted on PODP. See http://opendata.punecorporation.org/Citizen/CitizenDatasets/Index?categoryId=41 > "Reliability Indices-SAIFI-SAIDI-CAIDI".
+- 2017-18 data has been collated and cleaned and posted on PODP by students from SICSR Pune. See http://opendata.punecorporation.org/Citizen/CitizenDatasets/Index?categoryId=41 > "Reliability Indices-SAIFI-SAIDI-CAIDI".
 - Same feat has to be repeated for other years as well.
 
 ## Data Analysis
