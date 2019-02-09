@@ -18,6 +18,7 @@ Some things we can do
 - Compare between cities, regions.
 - Tie in with contemporary historical events like legislation, governance decisions.
 - Find relation between new registrations and population numbers. Do they add up? Would there be expiration numbers of any kind?
+- Compare growth of vehicles with other datasets like population growth, public transport ridership, GDP growth etc.
 
 ## Participate
 https://github.com/opendatapune/Problem-Statements/issues/19
