@@ -7,8 +7,9 @@ https://www.mahadiscom.in/reliability-indices/ : PDFs for each month spanning so
 - Same feat has to be repeated for other years as well.
 
 ## Data Analysis
-- Look up the definitions of terms like SAIFI
+- Look up the definitions of terms like SAIFI and plot the indices.
+- Compare rural Vs urban
 - Data is split by regions. Can be geo-visualized.
 - Month-wise trends analysis can be done.
 - Year-on-year comparison for same month of year can be done.
-- This can be co-related with other data like climate.
+- This can be co-related with other data like GDP/economic indicators for different regions, climate.
