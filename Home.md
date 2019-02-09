@@ -37,6 +37,7 @@ Welcome to the Problem-Statements wiki for Open Data Hackathon!
 ## Guidelines for data work
 - [[Clean CSV preparation]]
 - [[Visualization guidelines]]
+- [[Tabula tool for extracting tables from PDFs]]
 
 <br><hr><br>
 
