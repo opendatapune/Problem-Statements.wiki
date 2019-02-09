@@ -25,6 +25,9 @@ Welcome to the Problem-Statements wiki for Open Data Hackathon!
 - [[Property Tax data on PODP]]
 - [[PMJDY banks data analysis]]
 
+### Energy
+- [[Mahadiscom Reliability Indices]]
+
 ## Tasks that apply across themes
 - [[Fix misinterpreted dates in excel file]]
 - [[GUI tool to unpivot, make narrow pivoted data]]
