@@ -18,5 +18,8 @@ This is draft data from them, they have requested for feedback on it. So this da
 1. What is ward-wise ranking of trees per sq. km?
 2. How does canopy, height, girth, species stats vary across the city and between wards?
 
+### Useful links
+- http://www.diva-gis.org : DIVA GIS, free windows GIS software made for analyzing biodiversity data.
+
 ### Participate
 https://github.com/opendatapune/Problem-Statements/issues/7
