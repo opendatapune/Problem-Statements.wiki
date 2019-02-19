@@ -13,3 +13,6 @@ https://www.mahadiscom.in/reliability-indices/ : PDFs for each month spanning so
 - Month-wise trends analysis can be done.
 - Year-on-year comparison for same month of year can be done.
 - This can be co-related with other data like GDP/economic indicators for different regions, climate.
+
+## Participate
+https://github.com/opendatapune/Problem-Statements/issues/21
