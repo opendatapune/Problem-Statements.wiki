@@ -16,3 +16,6 @@ https://www.mahadiscom.in/reliability-indices/ : PDFs for each month spanning so
 
 ## Participate
 https://github.com/opendatapune/Problem-Statements/issues/21
+
+## Updates
+- SPPU 9 Feb Hackathon's Team 9 has extracted and compiled the data for 2015-16, but it needs some cleaning. See the issue for details.
