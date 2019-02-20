@@ -12,6 +12,7 @@ Just some guidelines and pitfalls to watch out for.
 - Is it conveying an insight coming out of the data?
 - Is it raising any questions?
 - Is it relevant to the larger social issue?
+- Is it pointing out possible anomalies or gaps in the data that need to be addressed?
 
 ### Tips
 - `mpld3` library in python combines the standard `matplotlib` viz's with d3.js and makes the viz _interactive_ . [Check it out](http://mpld3.github.io/).
