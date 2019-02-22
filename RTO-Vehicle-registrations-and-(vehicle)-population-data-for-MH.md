@@ -21,4 +21,5 @@ Some things we can do
 - Compare growth of vehicles with other datasets like population growth, public transport ridership, GDP growth etc.
 
 ## Participate
-https://github.com/opendatapune/Problem-Statements/issues/19
+- Work on New Registration data : https://github.com/opendatapune/Problem-Statements/issues/19
+- Work on Vehicle Populations data : https://github.com/opendatapune/Problem-Statements/issues/23 
