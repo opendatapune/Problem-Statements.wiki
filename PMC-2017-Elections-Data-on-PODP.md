@@ -11,5 +11,9 @@ Mostly in PDFs. Booth-wise numbers, winning candidates, ward-wise numbers.
 ## Data Combining
 - Same format data is split according to area and posted. Once this is converted, data from mulitple docs can be combined by adding filename / area in extra column
 
+## What can be done
+- Use [Ward maps from data repo](https://github.com/opendatapune/data) to visualized the numbers on map.
+- Compare votes polled by different parties
+
 ## Participate
 https://github.com/opendatapune/Problem-Statements/issues/24
