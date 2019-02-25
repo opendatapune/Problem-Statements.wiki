@@ -7,10 +7,8 @@ Welcome to the Problem-Statements wiki for Open Data Hackathon!
 - [[Water Tax data on PODP]]
 
 ### Transport
+- [[PMPML Depotwise Monthly Statistical Reports]]
 - [[PMPML GPS Logs of 8 days]]  
-- [[Mapping Rural Roads of Maharashtra on OpenStreetMap]]
-- [[Make road routes from stop locations]]
-- [[Find common stop patterns in bus routes data]]
 - [[RTO Vehicle registrations and (vehicle) population data for MH]]
 
 ### Population
@@ -35,6 +33,11 @@ Welcome to the Problem-Statements wiki for Open Data Hackathon!
 ## Tasks that apply across themes
 - [[Fix misinterpreted dates in excel file]]
 - [[GUI tool to unpivot, make narrow pivoted data]]
+
+### Transport - other
+- [[Mapping Rural Roads of Maharashtra on OpenStreetMap]]
+- [[Make road routes from stop locations]]
+- [[Find common stop patterns in bus routes data]]
 
 <br><hr><br>
 
